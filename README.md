@@ -1,6 +1,6 @@
 # New Breed Shopify Theme
 
-Shopify theme for [New Breed](https://newbreedpb.com) by [Yak](https://isaacyakl.com) based on the [Venture](https://themes.shopify.com/themes/venture/styles/snowboards) theme.
+Shopify theme for [New Breed](https://newbreedpb.com) by [Yak](https://www.yak-was-here.com/) based on the [Venture](https://themes.shopify.com/themes/venture/styles/snowboards) theme.
 
 Shopify Theme Kit References:
 
